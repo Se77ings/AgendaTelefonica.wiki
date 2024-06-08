@@ -5,3 +5,4 @@
 [RF04 - Deletar Contatos](https://github.com/Se77ings/AgendaTelefonica/wiki/RF04)  
 [RF05 - Contatos Ocultos](https://github.com/Se77ings/AgendaTelefonica/wiki/RF05)  
 [RF06 - Encerrar programa](https://github.com/Se77ings/AgendaTelefonica/wiki/RF06)  
+[RF07 - Lista Oculta](https://github.com/Se77ings/AgendaTelefonica/wiki/RF07)  
