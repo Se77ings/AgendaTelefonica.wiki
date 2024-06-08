@@ -9,9 +9,9 @@ Oferecemos um nível adicional de privacidade através de uma lista de contatos 
 
 ---
 << quando terminar as páginas, transformar em links >>  
-[Diagrama de implantação] (g1.com)
+[Diagrama de implantação](https://github.com/Se77ings/AgendaTelefonica/wiki/Diagrama-de-implantação)  
 Diagrama de casos de uso referentes ao requisito  
-Descrição de cada caso de uso como requisito funcional.  
+[Descrição de cada caso de uso como requisito funcional](https://github.com/Se77ings/AgendaTelefonica/wiki/Requisitos-Funcionais)  
 Diagrama de classes e dicionário de dados  
 Descrição dos requisitos não funcionais  
 Diagrama de sequência de todos os requisitos  
