@@ -1,1 +1,1 @@
-![Novo Projeto](https://github.com/Se77ings/AgendaTelefonica/assets/129302174/dc2e0b4c-3ae8-4396-b8b9-e8ffc0af5f35)
+![Deployment Diagram](https://github.com/Se77ings/AgendaTelefonica/assets/129302174/c28c8b9d-76b5-420e-b56f-4ad2d6946163)
