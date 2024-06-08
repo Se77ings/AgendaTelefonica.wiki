@@ -9,7 +9,7 @@ Oferecemos um nível adicional de privacidade através de uma lista de contatos 
 
 ---
 << quando terminar as páginas, transformar em links >>  
-Diagrama de implantação  
+[Diagrama de implantação] (g1.com)
 Diagrama de casos de uso referentes ao requisito  
 Descrição de cada caso de uso como requisito funcional.  
 Diagrama de classes e dicionário de dados  
