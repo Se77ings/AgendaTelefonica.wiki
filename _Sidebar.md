@@ -1,4 +1,5 @@
 ### [Pagina Principal](https://github.com/Se77ings/AgendaTelefonica/wiki)
+---
 ### [Diagrama de implantação](https://github.com/Se77ings/AgendaTelefonica/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
 ### [Diagrama de casos de uso referentes ao requisito](https://github.com/Se77ings/AgendaTelefonica/wiki/Casos-de-Uso)
 ### [Requisitos Funcionais](https://github.com/Se77ings/AgendaTelefonica/wiki/Requisitos-Funcionais)
