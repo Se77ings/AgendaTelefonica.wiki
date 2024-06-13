@@ -15,4 +15,4 @@ Oferecemos um nível adicional de privacidade através de uma lista de contatos 
 [Diagrama de classes e dicionário de dados](https://github.com/Se77ings/AgendaTelefonica/wiki/Diagrama-de-Classes)  
 Descrição dos requisitos não funcionais  
 Diagrama de sequência de todos os requisitos  
-Dicionário de dados  
+[Dicionário de dados](https://github.com/Se77ings/AgendaTelefonica/wiki/Dicionário-de-Dados-Geral)  
